@@ -1,0 +1,31 @@
+{
+  "name": "content-docs-i18n-mcp",
+  "version": "1.0.0",
+  "description": "100% offline, zero-dependency MCP server for Markdown docs linting, Flesch-Kincaid readability, SRT/VTT subtitle QA & timecode shifting, i18n JSON key/placeholder parity, and social/SEO limits.",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": {
+    "content-docs-i18n-mcp": "./server.mjs"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test_mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "markdown",
+    "readability",
+    "subtitles",
+    "srt",
+    "vtt",
+    "i18n",
+    "localization",
+    "offline"
+  ],
+  "author": "OnTechnologyCo",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
